@@ -4,6 +4,7 @@
   "description": "",
   "main": "index.js",
   "scripts": {
+    "start": "ts-node src/cli.ts",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
@@ -11,7 +12,7 @@
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
-    "inquirer": "^13.3.0",
+    "inquirer": "^9.3.8",
     "node-fetch": "^3.3.2",
     "uuid": "^13.0.0"
   },
